@@ -1,0 +1,23 @@
+~/.codex/config.toml
+
+[mcp_servers.mcp-atlassian]
+
+command = "uvx"
+
+args = ["mcp-atlassian@latest"]
+
+# forward these two variables from your environment (set in step 2)
+
+env_vars = ["JIRA_USERNAME", "JIRA_API_TOKEN"]
+
+# first start downloads the package with uvx; the default timeout is 10 s
+
+startup_timeout_sec = 60
+
+ 
+
+[mcp_servers.mcp-atlassian.env]
+
+JIRA_URL = "https://dev-it-team.atlassian.net"
+
+TOOLSETS = "all"
